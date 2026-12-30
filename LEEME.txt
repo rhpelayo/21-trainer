@@ -1,0 +1,17 @@
+21 TRAINER / v1.0
+
+PUBLICACIÓN GRATIS (GitHub Pages)
+1. En https://github.com/new crea un repositorio público llamado 21-trainer.
+2. Descomprime el ZIP. Sube todos los archivos directamente a la raíz del repositorio (no dentro de una carpeta adicional). Confirma los cambios.
+3. En Settings > Pages, elige Deploy from a branch, main, /(root), Save.
+4. Cuando GitHub muestre Visit site, abre ese enlace en Safari en tu iPhone.
+5. Compartir > Añadir a pantalla de inicio > Abrir como app web > Añadir.
+6. Abre la app con conexión una primera vez. En Ajustes comprueba el estado offline; después prueba modo avión.
+
+PRUEBA LOCAL: index.html puede abrirse en un navegador de computadora sin instalar nada. El modo instalable y caché offline requieren publicar por HTTPS (o servidor localhost para desarrollo).
+
+Los datos se guardan localmente. No hay servidor de estadísticas, apuestas, publicidad ni cuentas. No hay copia de seguridad automática.
+
+Reglas: 4–8 barajas, dealer peek, doble en cualquier mano inicial de dos cartas, S17/H17, DAS y late surrender configurables. Las manos se generan para practicar combinaciones. Referencia: https://wizardofodds.com/games/blackjack/strategy/4-decks/
+
+Pruebas: sintaxis JS y casos del motor de estrategia verificados. El entorno impidió abrir el sitio en Chromium; funcionamiento de interfaz, instalación Safari y caché offline pendientes de prueba en dispositivo.
